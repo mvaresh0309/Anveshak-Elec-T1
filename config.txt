@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 MCU = rp2040
+=======
+MCU = stm32f446
+>>>>>>> branch-A
